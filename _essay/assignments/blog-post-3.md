@@ -20,12 +20,16 @@ The models were not entirely accurate, but I thought that I could use them for t
 
 ### 3D Model Files
 
-- [Theodosius Obelisk (STL)](/assets/img/models/Theodosius_Obelisk_representational_MK4S.stl)
-- [Walled Obelisk (STL)](/assets/img/models/Walled_Obelisk_Orme_Dikilitas_corrected_MK4S.stl)
-- [Serpent Column (STL)](/assets/img/models/Serpent_Column_representational_MK4S.stl)
-- [Hippodrome terrain (STL)](/assets/img/models/terrain.stl)
+You can open each model below and rotate it in your browser:
+
+- [Theodosius Obelisk (STL)](https://github.com/piril94/piril94.github.io/blob/main/assets/img/models/Theodosius_Obelisk_representational_MK4S.stl)
+- [Walled Obelisk (STL)](https://github.com/piril94/piril94.github.io/blob/main/assets/img/models/Walled_Obelisk_Orme_Dikilitas_corrected_MK4S.stl)
+- [Serpent Column (STL)](https://github.com/piril94/piril94.github.io/blob/main/assets/img/models/Serpent_Column_representational_MK4S.stl)
+- [Hippodrome terrain (STL)](https://github.com/piril94/piril94.github.io/blob/main/assets/img/models/terrain.stl)
 
 ![My 3D-printed model of Istanbul’s Hippodrome](</assets/img/models/WhatsApp Image 2026-10-13 at 23.25.10.jpeg>)
+
+*My 3D-printed model of the Hippodrome, with the Theodosius Obelisk, the Walled Obelisk and the Serpent Column.*
 
 ### References
 
@@ -34,4 +38,3 @@ https://www.terraprinter.com/#lat=41.00855&lon=28.97128&z=13.00&p=55&b=46&tool=p
 https://twinery.org/2/#/stories/de8a6fd2-a6d0-4d10-93a5-b406588fa9ee
 
 Johnson, E. K., & Salter, A. (2025). Critical Making in the Age of AI. Amherst College Press. https://doi.org/10.3998/mpub.14510509
-
