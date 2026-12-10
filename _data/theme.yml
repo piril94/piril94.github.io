@@ -19,11 +19,9 @@
 # - Collection objectid: demo_001
 #
 image-style: full-image                # full-image, half-image, or no-image
-featured-image: /assets/img/writing-instruments.jpg
-featured-image-credit: "General Research Division, The New York Public Library. 'An illustration of writing brushes' The New York Public Library Digital Collections. 1908. [https://digitalcollections.nypl.org/items/07caacb0-c6cc-012f-af8d-58d385a7bc34](https://digitalcollections.nypl.org/items/07caacb0-c6cc-012f-af8d-58d385a7bc34)"
-featured-image-alt-text: "An illustration of writing brushes with Japanese labels" # Add alt text for accessibility
-
-
+featured-image: /assets/img/vavassore-istanbul.jpg
+featured-image-credit: "Giovanni Andrea Vavassore, Byzantium sive Constantinopolis, woodcut, Venice, c. 1520. Houghton Library, Harvard University, via Wikimedia Commons."
+featured-image-alt-text: "A woodcut view of Istanbul with the Golden Horn, ships and city walls"
 # NAVIGATION FEATURES
 
 # true/false options to turn on navigation features on navbar and homepage
