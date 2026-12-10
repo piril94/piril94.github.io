@@ -19,7 +19,8 @@
 # - Collection objectid: demo_001
 #
 image-style: full-image                # full-image, half-image, or no-image
-featured-image: /assets/img/Houghton_51-2570_-_Valvassori.jpgfeatured-image-credit: "Giovanni Andrea Vavassore, Byzantium sive Constantinopolis, woodcut, Venice, c. 1520. Houghton Library, Harvard University, via Wikimedia Commons."
+featured-image: /assets/img/Houghton_51-2570_-_Valvassori.jpg
+featured-image-credit: "Giovanni Andrea Vavassore, Byzantium sive Constantinopolis, woodcut, Venice, c. 1520. Houghton Library, Harvard University, via Wikimedia Commons."
 featured-image-alt-text: "A woodcut view of Istanbul with the Golden Horn, ships and city walls"
 # NAVIGATION FEATURES
 
