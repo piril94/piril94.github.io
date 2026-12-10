@@ -23,3 +23,15 @@ Working with Turkish revealed some limitations. In the settings I used, Voyant d
 ![A market garden beside the land walls of Istanbul](/assets/img/bostan-2.jpg)
 
 *Photos by the author, Istanbul, 2021–2023.*
+
+## References
+
+Aksoy, Asu. “İstanbul’un bostanları ve bostancıları şehrin geleceğini korumak için eşsiz bir kaynak” [Istanbul’s market gardens and gardeners: A unique resource for protecting the city’s future]. *Apaçık Radyo*, February 9, 2026. [Read online](https://apacikradyo.com.tr/programlar/kulturel-miras-ve-koruma-kim-icin-ne-icin/istanbulun-bostanlari-ve-bostancilari-sehrin).
+
+Aksoy, Asu, Burçin Altınsay, Deniz Özgür and Bediz Yılmaz. “Tarihi Piyalepaşa Bostanı’nı bu sefer ne bekliyor?” [What awaits the historic Piyalepaşa market garden this time?]. *Apaçık Radyo*, September 1, 2026. [Read online](https://apacikradyo.com.tr/kulturel-miras-ve-koruma-kim-icin-ne-icin/tarihi-piyalepasa-bostanini-bu-sefer-ne-bekliyor).
+
+Akiş, Fazıl Alp. “İstanbul’un surları (2): Bin 600 yıldır İstanbul’u besleyen Yedikule Bostanları” [Istanbul’s city walls (2): The Yedikule market gardens that have fed Istanbul for 1,600 years]. *Medyascope*, March 18, 2021. [Read online](https://medyascope.tv/2021/03/18/istanbulun-surlari-2-bin-600-yildir-istanbulu-besleyen-yedikule-bostanlari/).
+
+Temel, Mehmet. “İklim krizinde kent bostanlarının önemi arttı” [Urban market gardens have become more important amid the climate crisis]. *bianet*, December 4, 2026. [Read online](https://bianet.org/haber/iklim-krizinde-kent-bostanlarinin-onemi-artti-326043).
+
+Üşüdür, Esra. “Yedikule Bostanları’yla Birlikte Kadim Tarım Yöntemleri Yok Oluyor” [Ancient agricultural methods are disappearing along with the Yedikule market gardens]. *bianet*, October 31, 2018. [Read online](https://bianet.org/haber/yedikule-bostanlari-yla-birlikte-kadim-tarim-yontemleri-yok-oluyor-202193).
