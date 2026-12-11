@@ -50,12 +50,6 @@ By the end of the session, we want that our participants will be able to learn :
 - Participants showed their progress with a thumbs up.
 - The slides gave step-by-step instructions, so participants could work at their own pace.
 
-### What we would change
-
-- Show fewer alternative routes, and take time to come back to the big picture.
-- Compare ArcGIS StoryMaps and StoryMapJS more directly.
-- Remind participants at the start that they already have the slides.
-- Share the main teaching sequence among all facilitators.
 
 ## Reflection
 
