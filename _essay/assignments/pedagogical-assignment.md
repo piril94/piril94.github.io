@@ -36,7 +36,7 @@ By the end of the session, we want that our participants will be able to learn :
 
 1. **Introduction and goals ( 5 min).** We introduced the leading question and the goals, and linked the session to earlier classes.
 2. **ArcGIS StoryMaps and StoryMapJS ( 5 min).** A short reminder of ArcGIS StoryMaps, then an introduction to Knight Lab and StoryMapJS: who made it and why.
-3. **Example projects and basemaps ( 5 min).** Piril joined on Zoom and showed three projects: Travel Western North Carolina, The Runaway Scrape and the Southern Literary Trail. She explained the basemap options, which ones are free and which ones need extra steps.
+3. **Example projects and basemaps ( 5 min).** I joined on Zoom and showed three projects: Travel Western North Carolina, The Runaway Scrape and the Southern Literary Trail. I explained the basemap options, which ones are free and which ones need extra steps.
 4. **Walk-through: making a StoryMap ( 10 min).** We showed how to create a new StoryMap, set the map type, fill in the title slide, add place slides and add images by URL.
 5. **Practice time ( 15 min).** Participants built their own StoryMap with the sample data or their own material. A checklist on the slides guided them, and a "Stuck?" slide listed common problems, like the coordinate format and image URLs.
 6. **Putting the StoryMap on CB-Essay ( 25 min).**
